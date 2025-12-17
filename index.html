@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 2nd month with u ♡</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink: #ffb7c5;
+            --dark-pink: #f08080;
+            --bg: #fff5f7;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: var(--bg);
+            margin: 0;
+            flex-direction: column;
+            overflow: hidden;
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            cursor: pointer;
+            z-index: 20;
+            margin-top: 100px;
+        }
+
+        .envelope {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background-color: var(--pink);
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            z-index: 30;
+        }
+
+        .top-flap {
+            position: absolute;
+            top: 0;
+            width: 0;
+            height: 0;
+            border-left: 150px solid transparent;
+            border-right: 150px solid transparent;
+            border-top: 100px solid #ffdae0;
+            transform-origin: top;
+            transition: all 0.6s ease;
+            z-index: 40;
+        }
+
+        .card {
+            position: absolute;
+            top: 5px;
+            left: 15px;
+            width: 270px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: all 1s ease;
+            z-index: 10;
+            text-align: center;
+            box-sizing: border-box;
+            opacity: 0;
+        }
+
+        /* รูปภาพที่จะเด้งออกมา */
+        .side-photo {
+            position: absolute;
+            width: 130px; 
+            height: 130px;
+            border: 5px solid white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            object-fit: cover;
+            opacity: 0;
+            transition: all 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 5;
+        }
+
+        .photo-left {
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(-20deg);
+        }
+
+        .photo-right {
+            right: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(20deg);
+        }
+
+        /* เมื่อกดเปิด */
+        .envelope-wrapper.open .top-flap {
+            transform: rotateX(180deg);
+            z-index: 5;
+        }
+
+        .envelope-wrapper.open .card {
+            transform: translateY(-140px); 
+            opacity: 1;
+            z-index: 35;
+        }
+
+        .envelope-wrapper.open .photo-left {
+            left: -150px; 
+            top: -60px;
+            opacity: 1;
+            transform: rotate(-15deg);
+        }
+
+        .envelope-wrapper.open .photo-right {
+            right: -150px; 
+            top: -60px;
+            opacity: 1;
+            transform: rotate(15deg);
+        }
+
+        .text-header { font-size: 20px; font-weight: bold; color: var(--dark-pink); margin-bottom: 10px; display: block; }
+        .text-body { font-size: 14px; color: #555; line-height: 1.5; }
+
+        .heart {
+            position: fixed;
+            bottom: -50px;
+            font-size: 24px;
+            animation: float 4s linear forwards;
+            z-index: 100;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0); opacity: 1; }
+            100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+        }
+
+        .instruction { margin-top: 50px; color: var(--dark-pink); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="envelope-wrapper" id="wrapper">
+        <div class="top-flap"></div>
+        
+        <img src="https://i.ibb.co/PG0pGK6Q/image.jpg" class="side-photo photo-left" alt="รูปคู่ 1">
+        <img src="https://i.ibb.co/JW3BX798/image.jpg" class="side-photo photo-right" alt="รูปคู่ 2">
+
+        <div class="card">
+            <span class="text-header">Happy 2nd Month</span>
+            <span class="text-body">
+                สวัสดีเบบี้ วันนี้ครบสองเดือนอีกแล้วไวมากเลยว่ามั้ย แอบเขินนิดนึงเพราะเดือนนี้เค้าอัพเกรดเขียนโค้ดให้เบบี้เลย เดือนนี้ทั้งเบบี้แล้วก็เค้าเราสองคนโตขึ้นกันทั้งคู่เลยเพราะต่างคนต่างมีหน้าที่เป็นของตัวเอง แล้วเบบี้คนเก่งของเค้าก็ทำมันได้ดีมาก อยากบอกเบบี้ว่าอยากให้เบบี้ยิ้มหวานแฮปปี้ทุกวัน ช่วงนี้เบบี้ทำงานเหนื่อยทุกวันเลย อยากให้เธอพักผ่อนเยอะเยอะ ไม่ว่าอะไรจะใจร้ายกับเธอจะมีเค้าอยู่ตรงนี้ตลอด เค้ารอกอดเธอตรงนี้เสมอเลย เค้ารักเบบี้มากมากเลย สุขสันต์วันครบรอบสองเดือนค่ะ
+            </span>
+            <div style="margin-top: 10px; color: var(--pink); font-style: italic; font-weight: bold;">love u baby.</div>
+        </div>
+
+        <div class="envelope"></div>
+    </div>
+
+    <p class="instruction" id="hint">click me!❤️</p>
+
+    <script>
+        const wrapper = document.getElementById('wrapper');
+        const hint = document.getElementById('hint');
+
+        wrapper.addEventListener('click', function() {
+            if (!wrapper.classList.contains('open')) {
+                wrapper.classList.add('open');
+                hint.style.opacity = '0';
+                setInterval(createHeart, 300);
+            }
+        });
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            const colors = ['#ffb7c5', '#f08080', '#ffc0cb', '#ff69b4'];
+            heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+            document.body.appendChild(heart);
+            setTimeout(() => { heart.remove(); }, 4000);
+        }
+    </script>
+</body>
+</html>
